@@ -1,0 +1,41 @@
+.root {
+    -fx-font-family: "Inter";
+    -fx-font-size: 14px;
+    -fx-base: #f8f9fa;
+}
+
+.label {
+    -fx-font-family: "Inter";
+    -fx-text-fill: #495057;
+}
+
+.button {
+    -fx-font-family: "Inter";
+    -fx-font-weight: bold;
+    -fx-padding: 12 30;
+    -fx-background-radius: 8;
+}
+
+.text {
+    -fx-font-family: "Inter";
+}
+
+.menu-bar, .menu, .menu-item {
+    -fx-font-family: "Inter";
+}
+
+.table-view, .table-cell {
+    -fx-font-family: "Inter";
+}
+
+.tab {
+    -fx-font-family: "Inter";
+    -fx-font-weight: bold;
+}
+
+.big-title {
+    -fx-font-family: "Inter";
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-fill: #212529;
+}

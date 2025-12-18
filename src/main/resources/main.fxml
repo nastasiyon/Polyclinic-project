@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Text?>
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controller.MainController"
+      style="-fx-background-color: #f8f9fa; -fx-padding: 10;" stylesheets="@/styles.css">
+
+    <MenuBar>
+        <Menu text="Файл">
+            <MenuItem text="Выход" onAction="#logout" />
+        </Menu>
+        <Menu text="Данные">
+            <MenuItem text="Врачи" onAction="#showDoctors" />
+            <MenuItem text="Пациенты" onAction="#showPatients" />
+            <MenuItem text="Расписание" onAction="#showSchedules" />
+            <MenuItem text="Записи на прием" onAction="#showAppointments" />
+            <MenuItem text="Медкарты" onAction="#showMedicalRecords" />
+        </Menu>
+        <Menu fx:id="adminMenu" text="Админ">
+            <MenuItem text="Пользователи" onAction="#showUsers" />
+        </Menu>
+        <Menu fx:id="statsMenu" text="Статистика">
+            <MenuItem text="Показать статистику" onAction="#showStats" />
+        </Menu>
+        <Menu text="Об авторе">
+            <MenuItem text="Информация" onAction="#showAbout" />
+        </Menu>
+    </MenuBar>
+
+    <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <tabs>
+            <Tab text="Главная">
+                <VBox alignment="CENTER" spacing="30" style="-fx-padding: 80;">
+                    <Text text="Информационно-справочная система поликлиники" styleClass="big-title" />
+                    <Label text="Выберите раздел в меню выше" style="-fx-font-size: 18px;" />
+                </VBox>
+            </Tab>
+        </tabs>
+    </TabPane>
+
+</VBox>

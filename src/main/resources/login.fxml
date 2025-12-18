@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controller.LoginController"
+      alignment="CENTER" spacing="30" style="-fx-background-color: #f8f9fa; -fx-padding: 50;"
+      stylesheets="@/styles.css">
+
+    <Text text="Информационно-справочная система поликлиники"
+          styleClass="big-title" />
+
+    <VBox spacing="15" alignment="CENTER"
+          style="-fx-background-color: white; -fx-padding: 40; -fx-border-radius: 15; -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0, 0, 10);">
+
+        <Label text="Логин" />
+        <TextField fx:id="usernameField" promptText="Введите логин" prefWidth="300" />
+
+        <Label text="Пароль" />
+        <PasswordField fx:id="passwordField" promptText="Введите пароль" prefWidth="300" />
+
+        <!-- Блок выбора роли — изначально скрыт -->
+        <Label text="Кто вы?" fx:id="roleLabel" visible="false" managed="false" />
+        <ComboBox fx:id="roleCombo" promptText="Выберите роль" prefWidth="300"
+                  visible="false" managed="false" />
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="Войти" onAction="#login" />
+
+            <Button text="Регистрация" onAction="#showRegistration" />
+
+            <Button text="Отмена" onAction="#hideRegistration"
+                    visible="false" managed="false" fx:id="cancelButton" />
+
+            <Button text="Зарегистрироваться" onAction="#register"
+                    visible="false" managed="false" fx:id="registerButton" />
+        </HBox>
+    </VBox>
+
+</VBox>
